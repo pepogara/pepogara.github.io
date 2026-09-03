@@ -34,6 +34,13 @@ repo_trophies:
   theme_light: flat # https://github.com/ryo-ma/github-profile-trophy
   theme_dark: gitdimmed # https://github.com/ryo-ma/github-profile-trophy
 
+# The public github-readme-stats.vercel.app instance is permanently paused (DEPLOYMENT_PAUSED),
+# so repo/user cards default to the maintained fork below. Override with your own self-hosted
+# instance if you want full reliability: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
+external_services:
+  github_readme_stats_url: https://github-stats-extended.vercel.app
+  github_profile_trophy_url: https://github-profile-trophy.vercel.app # currently down (HTTP 402); trophies stay disabled above until self-hosted
+
 # -----------------------------------------------------------------------------
 # RSS Feed
 # -----------------------------------------------------------------------------
