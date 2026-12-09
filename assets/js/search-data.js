@@ -37,16 +37,11 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/eth/";
               },
-            },{id: "classes-laboratory-techniques-in-physics",
-          title: 'Laboratory Techniques in Physics',
-          description: "ENPH 352",
+            },{id: "classes-applications-of-ai-in-finance",
+          title: 'Applications of AI in Finance',
+          description: "COMM 486",
           section: "Classes",handler: () => {
-              window.location.href = "/classes/enph352/";
-            },},{id: "classes-applied-pde-39-s",
-          title: 'Applied PDE&amp;#39;s',
-          description: "MATH 400",
-          section: "Classes",handler: () => {
-              window.location.href = "/classes/math400/";
+              window.location.href = "/classes/comm486/";
             },},{id: "classes-pdm4ar",
           title: 'PDM4AR',
           description: "Planning and Decision Making for Autonomous Robots",
@@ -82,6 +77,11 @@ ninja.data = [{
           description: "UBC Capstone Project",
           section: "Projects",handler: () => {
               window.location.href = "/projects/capstone2/";
+            },},{id: "projects-transfer-learning-for-finance",
+          title: 'Transfer Learning for Finance',
+          description: "UBC COMM 486I",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/comm486/";
             },},{id: "projects-autonomous-racing-robot",
           title: 'Autonomous Racing Robot',
           description: "1st Place Winner.",
