@@ -18,7 +18,7 @@ social: true # includes social icons at the bottom of the page
 
 experiences:
   enabled: true # includes a list of experiences
-  scrollable: true # adds a vertical scroll bar if there are more than 3 experiences 
+  scrollable: true # adds a vertical scroll bar if there are more than 3 experiences
   limit: 5 # leave blank to include all the experiences in the `_experiences` folder
 
 latest_posts:
@@ -30,6 +30,8 @@ latest_posts:
 I studied [engineering physics at UBC](https://www.engphys.ubc.ca/), graduating in May 2026. The program splits fairly evenly between theoretical coursework and year-long project courses, and that mix is where most of my practical experience comes from. Control systems, prototyping, sensors, experimental design, and machine learning, learned as much in the lab as in the classroom. A couple of courses stood out in particular: my capstone projects, the most recent being a reinforcement learning project on RC cars, and a course on AI in finance where I built a two-step transfer learning framework based on a DSGE model.
 
 In 2024 I went on exchange to [ETH Zurich](https://ethz.ch/en.html), taking advanced master's-level courses in planning and decision-making for autonomous robots, aerodynamics, photonics, aeroelasticity, and managerial economics.
+
+Since August 2026 I've been working full time at [Powerex](https://powerex.com/) as a Rotational Analyst on the Quantitative Analytics team, building machine learning forecasts and the data pipelines behind them.
 
 My interests are fairly broad: robotics, software, mechanical design, optics, energy systems, and data-driven decision-making, generally anything that involves hardware, software, and theory working together. I like projects that sit at that intersection — prototyping a mechanism, optimizing an optical system, or writing the control logic that connects them.
 

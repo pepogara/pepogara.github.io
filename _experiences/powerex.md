@@ -1,38 +1,48 @@
 ---
 layout: job
-title: quantitative energy analyst @ powerex
+title: rotational analyst @ powerex
 company: Powerex
-position: Quantitative Energy Analyst
+position: Rotational Analyst, Quantitative Analytics
 location: Vancouver, BC
 start_date: 2025-05-01
-end_date: 2025-08-31
-skills: [Python, SQL, Excel, Optimization, Machine Learning]
+skills: [Python, LightGBM, SQL, Snowflake, dbt, Git, Optimization]
 ---
 
 ## Overview
 
-Powerex is an energy trading company that trades electricity across WECC in the day-ahead and real-time markets, along with natural gas and environmental credits. I joined the Front Office Analytics team, where I built quantitative tools and analyses to support traders on the power and gas desks and helped manage the LCFS credit portfolio. This was a good chance to use my technical skills in a financial industry setting.
+Powerex is an energy trading company that trades electricity across WECC in the day-ahead and real-time markets, along with natural gas and environmental credits. I joined as a Quantitative Energy Analyst co-op in summer 2025 and came back in August 2026 as a Rotational Analyst on the Quantitative Analytics team. My work sits between data engineering and machine learning: building forecasting models and the pipelines and tools that put them in front of traders.
 
 ---
 
 ## Technical Contributions
 
-### Financial Modeling & Automation
-* Built Excel-based discounted cash flow models used directly in trading decisions.
-* Automated forecasting workflows with SQL to cut down on manual spreadsheet work.
-* Built a custom optimization solver to figure out optimal battery capacity by region.
-* Put together ML models in Python for forecasting.
+### Run-of-River Generation Forecast
 
-### Trading Desk Support
-* Streamlined scenario analysis workflows so traders could iterate on strategies faster.
-* Integrated LCFS forecasting models into the desk's regular workflow, improving decision-making speed.
+- Built an hourly, week-ahead generation forecast for the run-of-river hydro facilities in BC, using plant actuals and weather forecasts as inputs.
+- Chose **LightGBM** (gradient-boosted trees) because it handles tabular weather features well and is quick to retrain as new data comes in.
+- The current model cuts forecast error (MAE) by about **50%** compared with the existing benchmark forecast. Work on it is ongoing.
+
+### Automation
+
+- Replaced a multi-model Excel workflow with a **Python** pipeline, reducing a roughly 3-day process to about 40 minutes, and presented the results to stakeholders for sign-off.
+
+### Data Platform
+
+- Moved model training and data cleaning for large grid datasets onto cloud compute, built as **dbt** models on **Snowflake** so that each step is versioned, code-reviewed in **Git**, and reproducible.
+- Built AI tooling on top of the data platform to make it easier to find and query data. It started as a side project and is now being rolled out to the team.
+
+### Trader Tools
+
+- Shipped Python tools and dashboards, usually in 1–2 days, that traders use daily.
+- As a co-op, built a custom optimization solver to size battery capacity by region.
 
 ---
 
 ## Key Skills & Tools
-* **Software:** Python, SQL, Excel, ML modeling.
-* **Finance:** DCF modeling, scenario analysis, LCFS credits.
-* **Optimization:** Battery capacity solver, forecasting automation.
+
+- **Machine learning:** LightGBM, time-series forecasting, Python.
+- **Data:** SQL, Snowflake, dbt, Git-based code review.
+- **Optimization:** custom solver for regional battery sizing.
 
 ---
 
