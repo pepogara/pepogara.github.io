@@ -5,7 +5,7 @@ permalink: /ubc/
 description: A list of some of the courses I've taken at UBC.
 nav: false
 nav_order: 3
-display_categories: [physics, math, engineering]
+display_categories: [physics, math, engineering, finance]
 horizontal: false
 ---
 

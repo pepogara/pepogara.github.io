@@ -6,4 +6,5 @@ img:
 importance: 4
 category: math
 school: ubc
+published: false
 ---

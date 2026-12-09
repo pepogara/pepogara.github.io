@@ -3,7 +3,7 @@ layout: page
 title: Multiagent RL project
 description: UBC Capstone Project
 img: assets/img/projects/capstone2/rc_cars.webp
-importance: 2
+importance: 1
 category: work
 related_publications: false
 ---
@@ -127,5 +127,5 @@ Felipe Garavelli, Sasan Ghasaei, William Gibbs, Itai Boss, and Mahdi Shakouri Ga
 
 ## Documents
 
-- [Final report (PDF)](/assets/pdf/capstone2/final_report.pdf)
-- [Project poster (PDF)](/assets/pdf/capstone2/poster.pdf)
+- [Final report (PDF)](/assets/pdf/capstone2/final_report.pdf){:target="_blank"}
+- [Project poster (PDF)](/assets/pdf/capstone2/poster.pdf){:target="_blank"}

@@ -33,6 +33,6 @@ In 2024 I went on exchange to [ETH Zurich](https://ethz.ch/en.html), taking adva
 
 Since August 2026 I've been working full time at [Powerex](https://powerex.com/) as a Rotational Analyst on the Quantitative Analytics team, building machine learning forecasts and the data pipelines behind them.
 
-My interests are fairly broad: robotics, software, mechanical design, optics, energy systems, and data-driven decision-making, generally anything that involves hardware, software, and theory working together. I like projects that sit at that intersection — prototyping a mechanism, optimizing an optical system, or writing the control logic that connects them.
+My interests are fairly broad: robotics, software, mechanical design, optics, energy systems, and data-driven decision-making, generally anything that involves hardware, software, and theory working together. I like projects that sit at that intersection, where I can prototye a mechanism, optimize an optical system, or write the control logic that connects it all.
 
 This site collects some of that work: the projects I've built, courses that shaped how I think, and experience I've picked up along the way. For more detail, my GitHub has the code behind most of it.

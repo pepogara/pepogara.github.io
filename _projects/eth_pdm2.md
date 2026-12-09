@@ -3,7 +3,7 @@ layout: page
 title: Lane Switching
 description: ETH pdm4ar
 img: assets/img/projects/pdm4ar2/hwy.gif
-importance: 4
+importance: 2
 category: fun
 ---
 
