@@ -2,9 +2,8 @@
 layout: page
 title: Applied PDE's
 description: MATH 400
-img: 
+img:
 importance: 4
 category: math
 school: ubc
 ---
-

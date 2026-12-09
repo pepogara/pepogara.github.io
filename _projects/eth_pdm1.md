@@ -21,5 +21,3 @@ The approach centers on **Sequential Convexification (SCvx)**: the nonlinear spa
 <div class="caption">
     Docking maneuver planned with SCvx.
 </div>
-
-

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: PDM4AR 
-description: Planning and Decision Making for Autonomous Robots 
-img: 
+title: PDM4AR
+description: Planning and Decision Making for Autonomous Robots
+img:
 importance: 4
 school: eth
 ---
@@ -33,4 +33,3 @@ This was a project-based course on planning and decision making for autonomous r
         </div>
     </div>
 </div>
-

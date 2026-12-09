@@ -15,8 +15,8 @@ horizontal: false
 {% assign ubc_classes = all_classes | where: "school", "ubc" %}
 
 {% if page.display_categories %}
-  {% for category in page.display_categories %}
-  
+{% for category in page.display_categories %}
+
     {% assign categorized_classes = ubc_classes | where: "category", category %}
     {% assign sorted_classes = categorized_classes | sort: "importance" %}
 
@@ -24,7 +24,7 @@ horizontal: false
       <a id="{{ category }}" href=".#{{ category }}">
         <h2 class="category">{{ category }}</h2>
       </a>
-      
+
       <div class="row row-cols-1 row-cols-md-3">
         {% for project in sorted_classes %}
           {% include projects.liquid %}
@@ -32,10 +32,10 @@ horizontal: false
       </div>
     {% endif %}
 
-  {% endfor %}
+{% endfor %}
 
 {% else %}
-  {% assign sorted_classes = ubc_classes | sort: "importance" %}
+{% assign sorted_classes = ubc_classes | sort: "importance" %}
   <div class="row row-cols-1 row-cols-md-3">
     {% for project in sorted_classes %}
       {% include projects.liquid %}

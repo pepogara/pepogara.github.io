@@ -5,7 +5,7 @@ permalink: /projects/
 description: Some projects I've worked on.
 nav: true
 nav_order: 3
-display_categories: [ ]
+display_categories: []
 horizontal: false
 ---
 

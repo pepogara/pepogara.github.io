@@ -4,7 +4,7 @@
 
 Personal academic/portfolio site (felipegaravelli.com), Jekyll, built on the
 al-folio theme. I've been stripping out theme features I don't use. Work in
-this repo is usually *removal*, not addition.
+this repo is usually _removal_, not addition.
 
 ## Commands
 

@@ -11,9 +11,9 @@ horizontal: false
 <div class="projects">
   {% assign all_classes = site.classes %}
 
-  {% assign eth_classes = all_classes | where: "school", "eth" %}
+{% assign eth_classes = all_classes | where: "school", "eth" %}
 
-  {% assign sorted_classes = eth_classes | sort: "importance" %}
+{% assign sorted_classes = eth_classes | sort: "importance" %}
 
   <div class="row row-cols-1 row-cols-md-3">
     {% for project in sorted_classes %}

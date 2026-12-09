@@ -2,16 +2,16 @@
 
 /* Desktop/tablet */
 .experience-date {
-  width: 30%;             /* give dates more room */
-  white-space: nowrap;    /* keep start–end date on one line */
-  padding-right: 1rem;    /* space between date and job */
+  width: 30%; /* give dates more room */
+  white-space: nowrap; /* keep start–end date on one line */
+  padding-right: 1rem; /* space between date and job */
 }
 
 /* Mobile */
 @media (max-width: 576px) {
   .experiences table tr {
     display: block;
-    margin-bottom: 1.25rem;   /* space between experience items */
+    margin-bottom: 1.25rem; /* space between experience items */
   }
 
   .experiences th,
@@ -22,7 +22,7 @@
   }
 
   .experience-date {
-    margin-bottom: 0.35rem;   /* space under date */
-    font-weight: 600;         /* make date stand out */
+    margin-bottom: 0.35rem; /* space under date */
+    font-weight: 600; /* make date stand out */
   }
 }
