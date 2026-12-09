@@ -67,8 +67,8 @@ ninja.data = [{
           description: "",
           section: "Experiences",handler: () => {
               window.location.href = "/experiences/insporos/";
-            },},{id: "experiences-quantitative-energy-analyst-powerex",
-          title: 'quantitative energy analyst @ powerex',
+            },},{id: "experiences-rotational-analyst-powerex",
+          title: 'rotational analyst @ powerex',
           description: "",
           section: "Experiences",handler: () => {
               window.location.href = "/experiences/powerex/";
