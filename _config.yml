@@ -188,6 +188,7 @@ exclude:
   - README.md
   - readme_preview/
   - vendor
+  - CLAUDE.md
 keep_files:
   - CNAME
   - .nojekyll
